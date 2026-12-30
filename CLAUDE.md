@@ -12,6 +12,9 @@ The maintainer is a beginner, so explain changes in plain language.
   contact address nerc@ceme.nust.edu.pk is fine.
 - Never use `git add -A` (or `git add .`). Stage files by name and check
   `git status` before committing.
+- The maintainer has approved publishing checked changes straight to `main`
+  without a pull request. For important updates (final rules, dates, fees),
+  show them the change first. Never force-push `main`.
 - Keep `data/`, `output/`, `*.xlsx` and `*.zip` in `.gitignore`.
 
 ## Content
