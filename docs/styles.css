@@ -1,0 +1,112 @@
+/* Colours used across the site. Change them here. */
+:root {
+  --mat: #0a4634;      /* green arena floor */
+  --mat-dark: #062e22; /* header and footer */
+  --tape: #ffffff;
+  --signal: #ffb224;   /* robot and highlights */
+  --ink: #10261e;
+  --paper: #ffffff;
+  --link: #0a5c43;
+  --heading: Bahnschrift, "DIN Alternate", "Roboto Condensed", "Arial Narrow", system-ui, sans-serif;
+  --text: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.6 var(--text);
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 70rem;
+  margin: 0 auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+h1, h2 { font-family: var(--heading); line-height: 1.05; margin: 0; text-wrap: balance; }
+
+a { color: var(--link); text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 0.15em; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+
+/* Header and logo area */
+.top { background: var(--mat-dark); color: #fff; }
+.top .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+.top p { margin: 0; font-size: 0.9375rem; line-height: 1.4; }
+.logos { display: flex; flex-wrap: wrap; gap: 1rem; }
+.logos:empty { display: none; }
+.logos img {
+  display: block;
+  height: 4rem;
+  width: auto;
+  max-width: 100%;
+  padding: 0.375rem;
+  background: #fff;
+  border-radius: 0.375rem;
+}
+
+/* Main banner */
+.mat { background: var(--mat); color: #fff; }
+.hero { padding-top: clamp(2.5rem, 7vw, 4.5rem); padding-bottom: clamp(2rem, 5vw, 3.5rem); }
+h1 { font-size: clamp(3.5rem, 13vw, 8rem); font-weight: 700; letter-spacing: -0.02em; }
+.full-name { margin: 0.75rem 0 0; font-size: clamp(1.25rem, 3.4vw, 2rem); line-height: 1.25; }
+.notice {
+  max-width: 34rem;
+  margin: 1.5rem 0 0;
+  color: var(--signal);
+  font-size: clamp(1.125rem, 2.2vw, 1.375rem);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Robot course drawing */
+.course { display: block; overflow: visible; width: 100%; height: auto; margin-top: clamp(2rem, 5vw, 3.5rem); }
+.tape path, .link path { fill: none; stroke: var(--tape); stroke-linejoin: round; }
+.tape path { stroke-width: 30; }
+.link path { stroke-width: 8; stroke-dasharray: 18 14; opacity: 0.6; }
+.body { fill: var(--signal); }
+.wheel { fill: var(--mat-dark); }
+.sensor { fill: #fff; stroke: var(--mat-dark); stroke-width: 5; }
+.robot {
+  offset-path: path("M70 145A85 85 0 0 1 240 145C240 215 130 270 70 360H430A90 90 0 0 0 520 270V150A90 90 0 0 0 340 150V270A90 90 0 0 0 430 360C540 360 605 250 610 145A85 85 0 0 1 780 145C780 215 670 270 610 360H940L1060 60H870");
+  offset-distance: 100%;
+  animation: drive 5s ease-in-out;
+}
+/* Drives the course once, then parks at the end. */
+@keyframes drive { from { offset-distance: 0%; } }
+@media (prefers-reduced-motion: reduce) { .robot { animation: none; } }
+
+/* Information */
+.info {
+  display: grid;
+  gap: 2.5rem;
+  padding-top: clamp(2.5rem, 6vw, 4.5rem);
+  padding-bottom: clamp(2.5rem, 6vw, 4.5rem);
+}
+.info section { min-width: 0; }
+.info p { margin: 1rem 0 0; max-width: 38rem; }
+h2 { font-size: clamp(1.75rem, 4vw, 2.25rem); }
+.links { list-style: none; margin: 1rem 0 0; padding: 0; }
+.links li { padding: 0.75rem 0; border-top: 1px solid #c9d6d0; }
+.links span { display: block; font-size: 0.9375rem; color: #4a5f56; }
+.links a { display: inline-block; font-weight: 600; overflow-wrap: anywhere; }
+
+@media (min-width: 50rem) {
+  .info { grid-template-columns: 3fr 2fr; gap: 5rem; }
+}
+
+footer { background: var(--mat-dark); color: #fff; font-size: 0.9375rem; }
+footer p { margin: 0; padding-top: 1.5rem; padding-bottom: 1.5rem; }
