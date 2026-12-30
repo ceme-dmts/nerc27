@@ -167,12 +167,11 @@ thead th { border-top: 0; padding-top: 0; font-size: 0.9375rem; color: var(--mut
 th:last-child, tr td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
 tfoot th, tfoot td { border-top: 2px solid var(--ink); font-weight: 700; }
 
-/* Past contests and photo gallery */
+/* NERC 2026 video and photo gallery */
 .past { padding-top: clamp(2.5rem, 6vw, 4.5rem); padding-bottom: clamp(2.5rem, 6vw, 4.5rem); }
 .past p { margin: 1rem 0 0; }
 .past .player { margin-top: 1.5rem; }
 .past .small { margin-top: 0.625rem; font-size: 0.9375rem; }
-.past h3 { margin-top: 2.5rem; }
 .gallery {
   display: grid;
   grid-auto-flow: column; /* phones: one row that swipes sideways */

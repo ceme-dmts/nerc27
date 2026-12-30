@@ -6,7 +6,7 @@
   <title>NERC 2027 | National Engineering Robotics Contest</title>
   <meta name="description" content="NERC 2027, the National Engineering Robotics Contest, organized by the Department of Mechatronics Engineering, NUST College of E&amp;ME. The draft theme is Modern Warehouse Logistics.">
   <meta name="theme-color" content="#0a4634">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 
@@ -63,10 +63,9 @@
     </div>
     <p class="small"><a href="https://youtu.be/3VDmG1GKHUo">Open this video on YouTube</a></p>
 
-    <h3>Photos from past contests</h3>
     <!-- PHOTO GALLERY: to add a photo, put it in docs/images/ and copy one
          figure block below. Upright photos (4:5) look best. -->
-    <div class="gallery" role="region" aria-label="Photos from past contests" tabindex="0">
+    <div class="gallery" role="region" aria-label="Photos from NERC 2026" tabindex="0">
       <figure>
         <img src="images/past-01.jpg" width="720" height="900" loading="lazy" alt="A small white humanoid robot raises its hand while a presenter kneels beside it with a microphone.">
       </figure>
@@ -128,15 +127,15 @@
         <h2>Draft 2027 theme: Modern Warehouse Logistics</h2>
         <p class="lead">Build a robot that runs a small warehouse by itself. It reads colour cards to choose the right packages, delivers them to storage boxes, and parks at the top of a ramp.</p>
         <p>This theme is for the Indigenous category.</p>
-        <p><a class="button" href="files/nerc-2027-draft-theme-v0.9.pdf" download>Download the draft theme (PDF, 3.6 MB)</a></p>
+        <p><a class="button" href="files/nerc-2027-draft-theme-v0.9.pdf" download>Download the draft theme (PDF, 3.7 MB)</a></p>
         <figure>
           <div class="player">
-            <iframe src="https://www.youtube-nocookie.com/embed/kz-1DOrE3JQ" title="Draft NERC 2027 theme video" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <iframe src="https://www.youtube-nocookie.com/embed/rYXFtXqWSGE" title="Draft NERC 2027 theme video" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
           </div>
-          <figcaption>Draft theme video. <a href="https://youtu.be/kz-1DOrE3JQ">Open it on YouTube</a></figcaption>
+          <figcaption>Draft theme video. <a href="https://youtu.be/rYXFtXqWSGE">Open it on YouTube</a></figcaption>
         </figure>
         <figure>
-          <img src="images/robot-collecting-pallets.jpg" width="1600" height="900" loading="lazy" alt="Computer drawing of a two-wheeled robot by the arena wall. One small wooden package with a ring on top is on the robot and another floats towards it. Two more wait on stands, one marked red and one marked blue.">
+          <img src="images/robot-collecting-pallets.jpg" width="1600" height="900" loading="lazy" alt="Computer drawing of a two-wheeled robot by the arena wall. One small wooden package with a hook on top is on the robot and another floats towards it. Two more wait on stands, one marked red and one marked blue.">
           <figcaption>A robot collecting packages. How your robot picks them up is for your team to design.</figcaption>
         </figure>
       </section>
@@ -146,7 +145,7 @@
           <h3>What the robot must do</h3>
           <ol class="steps">
             <li>Start behind the line. Four packages, P1 to P4, wait on platforms along the walls, each above a colour card.</li>
-            <li>Take the 3 packages with blue cards out of the pick zone, which is the area around the platforms. Leave the one with the red card.</li>
+            <li>Take the 3 packages with blue cards out of the pick zone, which is the top three rows of the grid (Figure 2 in the draft theme). Leave the one with the red card.</li>
             <li>Place one package in a blue bay of each storage box: S1, S2 and S3.</li>
             <li>Drive up the ramp and stop fully inside the parking area.</li>
           </ol>
@@ -166,7 +165,7 @@
             </tbody>
             <tfoot><tr><th scope="row">Total</th><td>100</td></tr></tfoot>
           </table>
-          <p>Picking up the red-card package costs 20 points.</p>
+          <p>If the red-card package leaves its platform, the team loses 20 points.</p>
         </section>
       </div>
 
@@ -181,8 +180,8 @@
           <dl class="facts">
             <dt>Floor</dt><dd>White, with a grid of 3 cm black tape for line following. Grid squares are 12 × 12 inches.</dd>
             <dt>Walls</dt><dd>5 inches high</dd>
-            <dt>Packages</dt><dd>Small four-legged wooden platforms with a steel ring on top. The exact size is still being decided.</dd>
-            <dt>Storage boxes</dt><dd>8 × 8 inches, with a wall down the middle and no side, back or top walls. Each has one blue bay and one red bay.</dd>
+            <dt>Packages</dt><dd>Small four-legged wooden platforms with an open steel hook on top. The exact size is still being decided.</dd>
+            <dt>Storage boxes</dt><dd>8 × 8 inches and 5 inches high, with a wall down the middle and no side, back or top walls. Each has one blue bay and one red bay. Packages are picked up and placed at the same height.</dd>
             <dt>Ramp</dt><dd>5 inches high, with a 22° slope</dd>
           </dl>
         </section>

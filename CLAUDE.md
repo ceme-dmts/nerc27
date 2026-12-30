@@ -34,16 +34,21 @@ The maintainer is a beginner, so explain changes in plain language.
   category theme v0.9 (December 2026), which replaces the older v1.1.
   Keep the yellow draft notice and "draft" labels until the maintainer confirms the final version. The objects are
   called "packages", not "pallets". Still to be confirmed, so do not state them:
-  package dimensions, storage-box wall thickness, the exact pick-zone boundary,
-  and exactly when the red-package penalty applies.
+  package dimensions, the hook's size (which also means the package's overall
+  height and weight) and storage-box wall thickness.
+- Confirmed by the maintainer (30 December 2026): the pick zone is the top three
+  rows of the grid; the red-package penalty applies when that package leaves its
+  platform; storage boxes are 5 inches high, the same as the platforms; packages
+  have an open steel screw hook on top, not a ring.
 - The maintainer asked for both YouTube videos to play inside the page. Use the
   privacy-enhanced player (`youtube-nocookie.com`) with `loading="lazy"`, and
   keep the plain link under each one. No other embeds.
-- The NERC 2026 video and past photos stay directly below the banner.
-  The photos have no visible captions, but keep their `alt` text.
-- The PDF in `docs/files/` is the maintainer's v0.9 with two dmtsnust.com
-  addresses replaced by this site's address. Check every new PDF for that
-  address before publishing it.
+- The NERC 2026 video and photos stay directly below the banner. The photos
+  (`past-*.jpg`) are all from 2026. They have no heading or visible captions, but
+  keep their `alt` text.
+- The PDF in `docs/files/` is the maintainer's v0.9 (rebuilt 30 December 2026),
+  which already uses this site's address. Check every new PDF for dmtsnust.com
+  before publishing it.
 - The theme says FAQs on this site are part of the rules. Every rules answer in
   `docs/faq.html` must come from the theme document. Never make one up.
 - In photos, team and robot names are fine to show, so do not blur them. Crop

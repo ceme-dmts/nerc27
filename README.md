@@ -59,7 +59,7 @@ every number below it. Then follow the `DRAFT NOTICE` comment to remove the yell
 notice, and remove the other uses of the word "draft".
 
 To change a video, replace its code in `docs/index.html`. In
-`https://youtu.be/kz-1DOrE3JQ` the code is `kz-1DOrE3JQ`. Each code appears
+`https://youtu.be/rYXFtXqWSGE` the code is `rYXFtXqWSGE`. Each code appears
 twice: in the player and in the link below it.
 
 ## Change a picture
@@ -69,7 +69,10 @@ in `docs/index.html`. Also update the `alt` text, which describes the picture fo
 people who cannot see it. Pictures about 1600 pixels wide and under 300 KB load
 quickly on phones.
 
-## Add photos of past contests
+## Add contest photos
+
+The photos on the page are all from NERC 2026, so they sit under
+"NERC 2026 highlights" without a heading of their own.
 
 1. Choose clear upright photos, about 720 × 900 pixels and under 200 KB each.
    Get permission from the people shown, and from parents for school students.
@@ -102,7 +105,7 @@ exactly, including capital letters.
 The colours are listed at the top of `docs/styles.css`. Keep text easy to read
 against its background.
 
-After changing `docs/styles.css`, raise the number in `styles.css?v=3` in both
+After changing `docs/styles.css`, raise the number in `styles.css?v=4` in both
 `docs/index.html` and `docs/faq.html`. Otherwise some visitors keep seeing the
 old design for a while.
 
