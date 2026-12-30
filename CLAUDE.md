@@ -28,8 +28,10 @@ The maintainer is a beginner, so explain changes in plain language.
   and a footer with the department name and 2027.
 
 - Theme details come from the maintainer's draft Indigenous category theme, v1.1.
-  Keep the "draft" note until the maintainer confirms the final version. Pallet
+  Keep the yellow draft notice and "draft" labels until the maintainer confirms the final version. Pallet
   dimensions are undecided, so do not state them.
+- The theme video is a picture that links to YouTube. Do not embed the player,
+  because it brings trackers and external scripts.
 - The draft PDF links to dmtsnust.com, so do not publish it as it is.
 
 ## Technical

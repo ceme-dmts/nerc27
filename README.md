@@ -52,7 +52,11 @@ software needed.
 
 The theme section comes from the draft Indigenous category theme, v1.1. When the
 final theme is ready, open `docs/index.html`, find the word `THEME`, and check
-every number below it. Then delete the line that begins "This is the draft theme".
+every number below it. Then follow the `DRAFT NOTICE` comment to remove the yellow
+notice, and remove the other uses of the word "draft".
+
+The video picture links to YouTube. To change the video, replace the
+`https://youtu.be/...` address in `docs/index.html`.
 
 ## Change a picture
 
