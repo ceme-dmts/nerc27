@@ -46,9 +46,12 @@ The maintainer is a beginner, so explain changes in plain language.
 - The NERC 2026 video and photos stay directly below the banner. The photos
   (`past-*.jpg`) are all from 2026. They have no heading or visible captions, but
   keep their `alt` text.
-- `docs/images/arena-top-view.png` is Figure 2 of the theme document. Replace it
-  whenever that drawing changes. It has no caption, at the maintainer's request,
-  and links to itself so that phone users can open it at full size.
+- `docs/images/arena-top-view.png` is Figure 2 of the theme document, and
+  `arena-top-view.gif` is the same drawing with the red card and the bay colours
+  changing in a loop. The page shows the GIF, or the PNG to visitors who turned
+  off animations. Replace both whenever that drawing changes. It has no caption,
+  at the maintainer's request, and links to the GIF so that phone users can open
+  it at full size.
 - The PDF in `docs/files/` is the maintainer's v0.9 (rebuilt 30 December 2026),
   which already uses this site's address. Check every new PDF for dmtsnust.com
   before publishing it.
