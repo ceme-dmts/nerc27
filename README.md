@@ -11,6 +11,7 @@ Once published, the site address will be <https://ceme-dmts.github.io/nerc27/>.
 | File | Purpose |
 | --- | --- |
 | `docs/index.html` | The words and links on the page |
+| `docs/faq.html` | The questions and answers page |
 | `docs/styles.css` | The colours, sizes and layout |
 | `docs/images/` | The pictures on the page |
 | `docs/files/` | The theme document people can download |
@@ -69,12 +70,18 @@ quickly on phones.
 
 ## Add photos of past contests
 
-1. Choose clear photos, about 1200 pixels wide and under 300 KB each. Get
-   permission from the people shown, and from parents for school students.
-2. Upload them to `docs/images/`, with simple names such as `nerc-2026-1.jpg`.
-3. In `docs/index.html`, find the words `PHOTO GALLERY` and follow the example.
+1. Choose clear upright photos, about 720 × 900 pixels and under 200 KB each.
+   Get permission from the people shown, and from parents for school students.
+   Team and robot names are fine to show.
+2. Upload them to `docs/images/`, with simple names such as `past-11.jpg`.
+3. In `docs/index.html`, find `PHOTO GALLERY`, copy one `<figure>` block, and
+   change the file name, the `alt` text and the caption.
 
-The gallery stays hidden until it has a photo in it.
+## Add or change questions and answers
+
+Open `docs/faq.html`, copy one block from `<details>` to `</details>`, and change
+the words. The theme document says FAQs on this website are part of the rules, so
+publish only answers the organizers have agreed.
 
 ## Replace the theme document
 
@@ -92,6 +99,10 @@ exactly, including capital letters.
 
 The colours are listed at the top of `docs/styles.css`. Keep text easy to read
 against its background.
+
+After changing `docs/styles.css`, raise the number in `styles.css?v=2` in both
+`docs/index.html` and `docs/faq.html`. Otherwise some visitors keep seeing the
+old design for a while.
 
 ## Keep private information out
 

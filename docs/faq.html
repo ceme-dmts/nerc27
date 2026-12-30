@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Questions and answers | NERC 2027</title>
+  <meta name="description" content="Answers to common questions about NERC 2027: who can take part, how to build the robot, and what happens in a match. Based on the draft theme.">
+  <meta name="theme-color" content="#0a4634">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+
+  <header class="top">
+    <div class="wrap">
+      <!-- LOGO AREA: to add another logo, put the file in docs/images/ and
+           copy one of the img lines below. -->
+      <div class="logos">
+        <img src="images/logo-nust.png" width="256" height="256" alt="National University of Sciences and Technology, Pakistan">
+        <img src="images/logo-eme.png" width="256" height="256" alt="College of Electrical and Mechanical Engineering">
+      </div>
+
+      <p>Department of Mechatronics Engineering<br>NUST College of E&amp;ME</p>
+      <nav><a href="./">NERC 2027 home</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap faq">
+    <h1>Questions and answers</h1>
+    <!-- DRAFT NOTICE: every answer about rules comes from draft theme v0.9.
+         Check them all when the final theme is released, then delete this. -->
+    <p class="draft"><strong>Based on the draft theme, version 0.9.</strong> These answers may change and are not official rulings yet.</p>
+
+    <!-- To add a question, copy one details block and change the words. -->
+    <section>
+      <h2>Taking part</h2>
+      <details>
+        <summary>When and where is NERC 2027?</summary>
+        <p>This has not been announced yet. Dates and registration details will be posted on this website.</p>
+      </details>
+      <details>
+        <summary>How do we register, and is there a fee?</summary>
+        <p>Registration is not open yet. The details, including any fee, will be posted on this website.</p>
+      </details>
+      <details>
+        <summary>Who can take part?</summary>
+        <p>The Indigenous category is for university students. Team members must be currently registered at an engineering or polytechnic institution. The Modular category has separate classes for schools and universities.</p>
+      </details>
+      <details>
+        <summary>What is the difference between Indigenous and Modular?</summary>
+        <p>Indigenous robots are built from scratch by the team. Modular robots are built from ready-made kits, such as Lego.</p>
+      </details>
+      <details>
+        <summary>How many people can be in a team?</summary>
+        <p>Up to 6 in the Indigenous category.</p>
+      </details>
+      <details>
+        <summary>Can students from two institutions form one team?</summary>
+        <p>Yes, in the Indigenous category. The team is registered under the institution with the most members, or both institutions give official consent when registering, before the contest starts.</p>
+      </details>
+      <details>
+        <summary>Where are the rules for the Modular category?</summary>
+        <p>They are not on this website yet. The theme document here covers the Indigenous category only.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>Building the robot (Indigenous category)</h2>
+      <details>
+        <summary>How big and heavy can the robot be?</summary>
+        <p>It should fit in a 12 × 12 inch square and weigh up to 12 kg. Up to 14 × 14 inches costs 10 points, and so does up to 14 kg. Anything over that is disqualified. There is no height limit.</p>
+      </details>
+      <details>
+        <summary>Which controller boards can we use?</summary>
+        <p>Only boards with no built-in Wi-Fi or other wireless communication. This rules out boards such as the ESP32. Adding a wireless module is not allowed either.</p>
+      </details>
+      <details>
+        <summary>Which sensors, motors and wheels are allowed?</summary>
+        <p>Any colour sensor, any motor, and any wheels, including Mecanum and omni wheels. Distance and line sensors must be on the list in Annex B of the <a href="files/nerc-2027-draft-theme-v0.9.pdf">draft theme document</a>.</p>
+      </details>
+      <details>
+        <summary>What if a part we want is not on the list?</summary>
+        <p>Email its datasheet, picture, price and where to buy it to <a href="mailto:nerc@ceme.nust.edu.pk">nerc@ceme.nust.edu.pk</a>, and wait for permission before using it.</p>
+      </details>
+      <details>
+        <summary>What battery can we use?</summary>
+        <p>Any battery type up to 48 V DC, including power banks.</p>
+      </details>
+      <details>
+        <summary>How should the robot pick up a package?</summary>
+        <p>That is for your team to design. It can lift the package by its legs, by the ring on top, or in any other way that follows the rules. Dragging packages across the arena is not allowed.</p>
+      </details>
+      <details>
+        <summary>What size are the packages?</summary>
+        <p>The exact size is still being decided. The draft document gives proposed dimensions, marked TBC (to be confirmed).</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>During a match (Indigenous category)</h2>
+      <details>
+        <summary>How long is a match?</summary>
+        <p>Up to 3 minutes, with about 1 minute before it to set up.</p>
+      </details>
+      <details>
+        <summary>Can we retry?</summary>
+        <p>Yes, as often as you like within the 3 minutes. The clock keeps running, and each retry resets your score to zero.</p>
+      </details>
+      <details>
+        <summary>Will the colours be the same every time?</summary>
+        <p>No. The jury chooses the red card at random before every match and every retry, and may also swap the red and blue bays. Your robot has to read the colours during the run.</p>
+      </details>
+      <details>
+        <summary>Must the robot carry all three packages at once?</summary>
+        <p>No. It can carry them together or make several trips.</p>
+      </details>
+      <details>
+        <summary>What happens if the robot picks up the red-card package?</summary>
+        <p>It loses 20 points.</p>
+      </details>
+      <details>
+        <summary>Can the robot touch the walls?</summary>
+        <p>Yes, as long as it does not damage them. It must not drag a touch sensor along them.</p>
+      </details>
+      <details>
+        <summary>Can we park first to save time?</summary>
+        <p>No. Parking earns points only after all three packages are placed.</p>
+      </details>
+      <details>
+        <summary>Can we change the program during a match?</summary>
+        <p>No. You can program the robot only during the setup time, not after the start whistle or during retries.</p>
+      </details>
+      <details>
+        <summary>Will we get to practise on the real arena?</summary>
+        <p>Yes. Teams get time for a trial run one day before the contest. It may be short, because many teams take part.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>Still have a question?</h2>
+      <p>Write to <a href="mailto:nerc@ceme.nust.edu.pk">nerc@ceme.nust.edu.pk</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p class="wrap">Department of Mechatronics Engineering, NUST College of E&amp;ME, 2027</p>
+  </footer>
+
+</body>
+</html>

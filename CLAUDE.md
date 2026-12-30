@@ -1,6 +1,6 @@
 # NERC 2027 website
 
-Static one-page site for NERC (National Engineering Robotics
+Static two-page site (home and FAQ) for NERC (National Engineering Robotics
 Contest), organized by the Department of Mechatronics Engineering, NUST College
 of E&ME. Published with GitHub Pages from `main`, `/docs` folder, at `/nerc27/`.
 Audience: school and university students in Pakistan, teachers and sponsors.
@@ -41,15 +41,21 @@ The maintainer is a beginner, so explain changes in plain language.
 - The PDF in `docs/files/` is the maintainer's v0.9 with two dmtsnust.com
   addresses replaced by this site's address. Check every new PDF for that
   address before publishing it.
+- The theme says FAQs on this site are part of the rules. Every rules answer in
+  `docs/faq.html` must come from the theme document. Never make one up.
+- In photos, team and robot names are fine to show, so do not blur them. Crop
+  out children in the background.
 - Get the maintainer to choose photos of people. Do not pick them yourself.
 
 ## Technical
 
-- Plain HTML and CSS only: `docs/index.html`, `docs/styles.css`, pictures in
+- Plain HTML and CSS only: `docs/index.html`, `docs/faq.html`, `docs/styles.css`, pictures in
   `docs/images/`, the theme PDF in `docs/files/`, and an empty `docs/.nojekyll`.
 - No frameworks, build step, trackers, forms or external fonts.
 - Use relative links (`styles.css`, not `/styles.css`), because the site is
   served from `/nerc27/`.
+- After changing `styles.css`, raise the number in `styles.css?v=N` in both HTML
+  files, so visitors do not get an old saved copy.
 - Keep the page title, meta description, readable contrast and an original,
   modern robotics-inspired design.
 - Check the page at phone and desktop widths after every visual change.
