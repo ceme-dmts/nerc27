@@ -1,0 +1,39 @@
+# NERC 2027 website
+
+Static one-page placeholder site for NERC (National Engineering Robotics
+Contest), organized by the Department of Mechatronics Engineering, NUST College
+of E&ME. Published with GitHub Pages from `main`, `/docs` folder, at `/nerc27/`.
+Audience: school and university students in Pakistan, teachers and sponsors.
+The maintainer is a beginner, so explain changes in plain language.
+
+## Privacy and Git
+
+- Never commit participant names, CNICs, phone numbers or emails. The public
+  contact address nerc@ceme.nust.edu.pk is fine.
+- Never use `git add -A` (or `git add .`). Stage files by name and check
+  `git status` before committing.
+- Keep `data/`, `output/`, `*.xlsx` and `*.zip` in `.gitignore`.
+
+## Content
+
+- Do not invent dates, fees, venues, prizes, sponsors or statistics.
+- Do not copy from or link to dmtsnust.com. That site has been hacked.
+- Do not add logos unless the maintainer supplies them. Keep the marked
+  `LOGO AREA` in `docs/index.html`.
+- The page keeps: the heading "NERC 2027" with the full contest name below it;
+  the message "Dates, categories and registration will be announced soon."
+  until the maintainer supplies details; a short "What is NERC?" paragraph in
+  original words; the contact email; links to
+  https://www.facebook.com/nerc.eme/ and https://www.instagram.com/nerc.official;
+  and a footer with the department name and 2027.
+
+## Technical
+
+- Plain HTML and CSS only: `docs/index.html`, `docs/styles.css`, and an empty
+  `docs/.nojekyll`.
+- No frameworks, build step, trackers, forms or external fonts.
+- Use relative links (`styles.css`, not `/styles.css`), because the site is
+  served from `/nerc27/`.
+- Keep the page title, meta description, readable contrast and an original,
+  modern robotics-inspired design.
+- Check the page at phone and desktop widths after every visual change.
