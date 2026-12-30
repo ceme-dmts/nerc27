@@ -1,6 +1,6 @@
 # NERC 2027 website
 
-Static one-page placeholder site for NERC (National Engineering Robotics
+Static one-page site for NERC (National Engineering Robotics
 Contest), organized by the Department of Mechatronics Engineering, NUST College
 of E&ME. Published with GitHub Pages from `main`, `/docs` folder, at `/nerc27/`.
 Audience: school and university students in Pakistan, teachers and sponsors.
@@ -21,16 +21,21 @@ The maintainer is a beginner, so explain changes in plain language.
 - Do not add logos unless the maintainer supplies them. Keep the marked
   `LOGO AREA` in `docs/index.html`.
 - The page keeps: the heading "NERC 2027" with the full contest name below it;
-  the message "Dates, categories and registration will be announced soon."
-  until the maintainer supplies details; a short "What is NERC?" paragraph in
+  the message "Dates and registration will be announced soon." until the
+  maintainer supplies them; a short "What is NERC?" paragraph in
   original words; the contact email; links to
   https://www.facebook.com/nerc.eme/ and https://www.instagram.com/nerc.official;
   and a footer with the department name and 2027.
 
+- Theme details come from the maintainer's draft Indigenous category theme, v1.1.
+  Keep the "draft" note until the maintainer confirms the final version. Pallet
+  dimensions are undecided, so do not state them.
+- The draft PDF links to dmtsnust.com, so do not publish it as it is.
+
 ## Technical
 
-- Plain HTML and CSS only: `docs/index.html`, `docs/styles.css`, and an empty
-  `docs/.nojekyll`.
+- Plain HTML and CSS only: `docs/index.html`, `docs/styles.css`, pictures in
+  `docs/images/`, and an empty `docs/.nojekyll`.
 - No frameworks, build step, trackers, forms or external fonts.
 - Use relative links (`styles.css`, not `/styles.css`), because the site is
   served from `/nerc27/`.

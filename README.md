@@ -1,6 +1,6 @@
 # NERC 2027 website
 
-This repository holds the placeholder website for NERC 2027, the National
+This repository holds the website for NERC 2027, the National
 Engineering Robotics Contest, organized by the Department of Mechatronics
 Engineering, NUST College of E&ME.
 
@@ -12,6 +12,7 @@ Once published, the site address will be <https://ceme-dmts.github.io/nerc27/>.
 | --- | --- |
 | `docs/index.html` | The words and links on the page |
 | `docs/styles.css` | The colours, sizes and layout |
+| `docs/images/` | The pictures on the page |
 | `docs/.nojekyll` | An empty file telling GitHub to publish the files as they are. Leave it alone. |
 | `.gitignore` | Kinds of files Git should leave out, such as spreadsheets |
 | `CLAUDE.md` | Rules for the AI assistant working on this repository |
@@ -47,9 +48,22 @@ On the repository page, click **Code**, then **Download ZIP**. Unzip it and
 double-click `docs/index.html`. It opens in your browser, with no other
 software needed.
 
+## Update the theme details
+
+The theme section comes from the draft Indigenous category theme, v1.1. When the
+final theme is ready, open `docs/index.html`, find the word `THEME`, and check
+every number below it. Then delete the line that begins "This is the draft theme".
+
+## Change a picture
+
+Upload a new picture to `docs/images/`, then change the file name after `src=`
+in `docs/index.html`. Also update the `alt` text, which describes the picture for
+people who cannot see it. Pictures about 1600 pixels wide and under 300 KB load
+quickly on phones.
+
 ## Add logos
 
-1. Upload the logo files into a folder called `docs/images/`.
+1. Upload the logo files into a folder `docs/images/`.
 2. In `docs/index.html`, find the words `LOGO AREA` near the top.
 3. Follow the example written there. File names must match exactly, including
    capital letters.
