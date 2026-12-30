@@ -50,7 +50,8 @@ software needed.
 
 ## Update the theme details
 
-The theme section comes from the draft Indigenous category theme, v1.1. When the
+The theme section comes from the modified draft Indigenous category
+theme (December 2026). When the
 final theme is ready, open `docs/index.html`, find the word `THEME`, and check
 every number below it. Then follow the `DRAFT NOTICE` comment to remove the yellow
 notice, and remove the other uses of the word "draft".

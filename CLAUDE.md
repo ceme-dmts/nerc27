@@ -30,9 +30,12 @@ The maintainer is a beginner, so explain changes in plain language.
   https://www.facebook.com/nerc.eme/ and https://www.instagram.com/nerc.official;
   and a footer with the department name and 2027.
 
-- Theme details come from the maintainer's draft Indigenous category theme, v1.1.
-  Keep the yellow draft notice and "draft" labels until the maintainer confirms the final version. Pallet
-  dimensions are undecided, so do not state them.
+- Theme details come from the maintainer's modified draft Indigenous
+  category theme (December 2026), which replaces v1.1.
+  Keep the yellow draft notice and "draft" labels until the maintainer confirms the final version. The objects are
+  called "packages", not "pallets". Still to be confirmed, so do not state them:
+  package dimensions, storage-box wall thickness, the exact pick-zone boundary,
+  and exactly when the red-package penalty applies.
 - The theme video is a picture that links to YouTube. Do not embed the player,
   because it brings trackers and external scripts.
 - The draft PDF links to dmtsnust.com, so do not publish it as it is.
