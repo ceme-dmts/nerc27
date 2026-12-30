@@ -13,6 +13,7 @@ Once published, the site address will be <https://ceme-dmts.github.io/nerc27/>.
 | `docs/index.html` | The words and links on the page |
 | `docs/styles.css` | The colours, sizes and layout |
 | `docs/images/` | The pictures on the page |
+| `docs/files/` | The theme document people can download |
 | `docs/.nojekyll` | An empty file telling GitHub to publish the files as they are. Leave it alone. |
 | `.gitignore` | Kinds of files Git should leave out, such as spreadsheets |
 | `CLAUDE.md` | Rules for the AI assistant working on this repository |
@@ -50,8 +51,8 @@ software needed.
 
 ## Update the theme details
 
-The theme section comes from the modified draft Indigenous category
-theme (December 2026). When the
+The theme section comes from the draft Indigenous category
+theme, v0.9 (December 2026). When the
 final theme is ready, open `docs/index.html`, find the word `THEME`, and check
 every number below it. Then follow the `DRAFT NOTICE` comment to remove the yellow
 notice, and remove the other uses of the word "draft".
@@ -66,14 +67,26 @@ in `docs/index.html`. Also update the `alt` text, which describes the picture fo
 people who cannot see it. Pictures about 1600 pixels wide and under 300 KB load
 quickly on phones.
 
-## Add logos
+## Add photos of past contests
 
-1. Upload the logo files into a folder `docs/images/`.
-2. In `docs/index.html`, find the words `LOGO AREA` near the top.
-3. Follow the example written there. File names must match exactly, including
-   capital letters.
+1. Choose clear photos, about 1200 pixels wide and under 300 KB each. Get
+   permission from the people shown, and from parents for school students.
+2. Upload them to `docs/images/`, with simple names such as `nerc-2026-1.jpg`.
+3. In `docs/index.html`, find the words `PHOTO GALLERY` and follow the example.
 
-Until you add logos, that space stays hidden from visitors.
+The gallery stays hidden until it has a photo in it.
+
+## Replace the theme document
+
+Upload the new PDF to `docs/files/`. In `docs/index.html`, find
+`Download the draft theme` and change the file name and size on that line.
+Check first that the PDF does not mention the old, hacked website.
+
+## Change or add logos
+
+Logos are in `docs/images/`. Find the words `LOGO AREA` near the top of
+`docs/index.html` and copy or change an image line. File names must match
+exactly, including capital letters.
 
 ## Change the colours
 

@@ -21,7 +21,7 @@ The maintainer is a beginner, so explain changes in plain language.
 
 - Do not invent dates, fees, venues, prizes, sponsors or statistics.
 - Do not copy from or link to dmtsnust.com. That site has been hacked.
-- Do not add logos unless the maintainer supplies them. Keep the marked
+- The NUST and E&ME logos are supplied. Do not add other logos unless the maintainer supplies them. Keep the marked
   `LOGO AREA` in `docs/index.html`.
 - The page keeps: the heading "NERC 2027" with the full contest name below it;
   the message "Dates and registration will be announced soon." until the
@@ -30,20 +30,23 @@ The maintainer is a beginner, so explain changes in plain language.
   https://www.facebook.com/nerc.eme/ and https://www.instagram.com/nerc.official;
   and a footer with the department name and 2027.
 
-- Theme details come from the maintainer's modified draft Indigenous
-  category theme (December 2026), which replaces v1.1.
+- Theme details come from the maintainer's draft Indigenous
+  category theme v0.9 (December 2026), which replaces the older v1.1.
   Keep the yellow draft notice and "draft" labels until the maintainer confirms the final version. The objects are
   called "packages", not "pallets". Still to be confirmed, so do not state them:
   package dimensions, storage-box wall thickness, the exact pick-zone boundary,
   and exactly when the red-package penalty applies.
 - The theme video is a picture that links to YouTube. Do not embed the player,
   because it brings trackers and external scripts.
-- The draft PDF links to dmtsnust.com, so do not publish it as it is.
+- The PDF in `docs/files/` is the maintainer's v0.9 with two dmtsnust.com
+  addresses replaced by this site's address. Check every new PDF for that
+  address before publishing it.
+- Get the maintainer to choose photos of people. Do not pick them yourself.
 
 ## Technical
 
 - Plain HTML and CSS only: `docs/index.html`, `docs/styles.css`, pictures in
-  `docs/images/`, and an empty `docs/.nojekyll`.
+  `docs/images/`, the theme PDF in `docs/files/`, and an empty `docs/.nojekyll`.
 - No frameworks, build step, trackers, forms or external fonts.
 - Use relative links (`styles.css`, not `/styles.css`), because the site is
   served from `/nerc27/`.
