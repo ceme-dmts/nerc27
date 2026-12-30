@@ -40,6 +40,7 @@ The maintainer is a beginner, so explain changes in plain language.
   privacy-enhanced player (`youtube-nocookie.com`) with `loading="lazy"`, and
   keep the plain link under each one. No other embeds.
 - The NERC 2026 video and past photos stay directly below the banner.
+  The photos have no visible captions, but keep their `alt` text.
 - The PDF in `docs/files/` is the maintainer's v0.9 with two dmtsnust.com
   addresses replaced by this site's address. Check every new PDF for that
   address before publishing it.

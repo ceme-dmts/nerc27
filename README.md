@@ -76,7 +76,8 @@ quickly on phones.
    Team and robot names are fine to show.
 2. Upload them to `docs/images/`, with simple names such as `past-11.jpg`.
 3. In `docs/index.html`, find `PHOTO GALLERY`, copy one `<figure>` block, and
-   change the file name, the `alt` text and the caption.
+   change the file name and the `alt` text, which describes the photo for people
+   who cannot see it.
 
 ## Add or change questions and answers
 
