@@ -36,8 +36,10 @@ The maintainer is a beginner, so explain changes in plain language.
   called "packages", not "pallets". Still to be confirmed, so do not state them:
   package dimensions, storage-box wall thickness, the exact pick-zone boundary,
   and exactly when the red-package penalty applies.
-- The theme video is a picture that links to YouTube. Do not embed the player,
-  because it brings trackers and external scripts.
+- The maintainer asked for both YouTube videos to play inside the page. Use the
+  privacy-enhanced player (`youtube-nocookie.com`) with `loading="lazy"`, and
+  keep the plain link under each one. No other embeds.
+- The NERC 2026 video and past photos stay directly below the banner.
 - The PDF in `docs/files/` is the maintainer's v0.9 with two dmtsnust.com
   addresses replaced by this site's address. Check every new PDF for that
   address before publishing it.
@@ -51,7 +53,8 @@ The maintainer is a beginner, so explain changes in plain language.
 
 - Plain HTML and CSS only: `docs/index.html`, `docs/faq.html`, `docs/styles.css`, pictures in
   `docs/images/`, the theme PDF in `docs/files/`, and an empty `docs/.nojekyll`.
-- No frameworks, build step, trackers, forms or external fonts.
+- No frameworks, build step, trackers, forms or external fonts. The two
+  YouTube players are the only exception.
 - Use relative links (`styles.css`, not `/styles.css`), because the site is
   served from `/nerc27/`.
 - After changing `styles.css`, raise the number in `styles.css?v=N` in both HTML
